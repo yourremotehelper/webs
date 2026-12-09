@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Castellón Reformas | Reformas en Castellón de la Plana</title>
+<meta name="description" content="Reformamos viviendas, locales comerciales y comunidades de vecinos: cocinas, baños, suelos, fachadas y accesibilidad. Cuidamos cada detalle y procuramos en">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.in{width:min(1160px,calc(100% - 40px));margin:0 auto}
+.cab{position:sticky;top:0;z-index:20}
+.cab .in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.marca{text-decoration:none}
+.cab nav{display:flex;gap:22px;align-items:center;font-weight:500}
+.cab nav a{text-decoration:none}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 20px;text-decoration:none;font-weight:600;border:0;cursor:pointer;font:inherit;font-weight:600;line-height:1.2}
+.btn.peq{padding:9px 14px}
+.sec{padding:clamp(56px,8vw,96px) 0}
+.sec h3{line-height:1.2}
+ul,ol{list-style:none;margin:0;padding:0}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;align-items:start}
+.galeria figure{margin:0}
+.galeria img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.galeria .grande{grid-column:span 2;grid-row:span 2;align-self:stretch;display:flex;flex-direction:column}
+.galeria .grande img{aspect-ratio:auto;flex:1;min-height:0;height:100%}
+.galeria.vacia figure{opacity:.9}
+.nota{color:inherit;opacity:.7;margin:14px 0 0;font-size:.95rem}
+.nota-google{font-size:1.05rem;margin:-10px 0 26px}
+.citas{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.citas blockquote{margin:0}
+.citas p{margin:0 0 10px}
+.citas footer{font-weight:600;font-size:.95rem}
+.contacto-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px);align-items:start}
+.contacto h2{margin-top:0}
+.contacto .lead{font-size:1.1rem;margin:-14px 0 24px;max-width:40ch}
+.datos li{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:10px 0;border-top:1px solid rgba(255,255,255,.15)}
+.datos span{font-size:.92rem}
+.form{display:flex;flex-direction:column;gap:14px}
+.form label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:.95rem}
+.form input,.form textarea{font:inherit;padding:12px 14px;width:100%;color:inherit}
+.form .btn{justify-content:center}
+.form .mini{margin:0;font-size:.85rem;opacity:.7}
+.mapa{margin-top:clamp(28px,4vw,44px);position:relative}
+.mapa iframe{display:block;width:100%;height:clamp(260px,32vw,380px);border:0;border-radius:var(--radio,8px);background:rgba(127,127,127,.15)}
+.mapa a{position:absolute;right:14px;bottom:14px;background:#fff;color:#1d1d1d;text-decoration:none;font-weight:600;font-size:.92rem;padding:9px 14px;border-radius:var(--radio,8px);box-shadow:0 6px 18px -6px rgba(0,0,0,.35)}
+.pie .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:26px 0;font-size:.92rem}
+.pie p{margin:0}
+.pie .legal{display:flex;gap:16px}
+.wa-flotante{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:none;place-items:center;box-shadow:0 8px 24px -6px rgba(0,0,0,.4);z-index:30}
+.wa-flotante svg{width:28px;height:28px}
+.demo-bar{background:#FFF4C2;color:#3D3300;text-align:center;font:500 14px/1.4 system-ui,sans-serif;padding:9px 16px}
+@media (max-width:820px){.cab nav .lnk{display:none}.contacto-grid{grid-template-columns:1fr}.galeria .grande{grid-column:auto;grid-row:auto}.galeria .grande img{aspect-ratio:4/3;height:auto}}
+@media (max-width:640px){.wa-flotante{display:grid}body{font-size:16px}.datos li{grid-template-columns:1fr;gap:2px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+:root{--radio:4px;--mesa:#E6EAEE;--hoja:#FFFFFF;--tinta:#1E2B45;--suave:#5E6A7E;--sello:#B83A2F;--regla:#D3DAE2}
+body{font-family:"Instrument Sans",system-ui,sans-serif;background:var(--mesa);color:var(--tinta)}
+.cab{background:var(--mesa)}
+.marca{font-weight:700;font-size:1.15rem}
+.btn{border-radius:4px}
+.btn.primario{background:var(--tinta);color:#fff}
+.btn.secundario{background:transparent;color:var(--tinta);box-shadow:inset 0 0 0 1.5px var(--tinta)}
+.hero .in{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,72px);align-items:center;padding:clamp(40px,7vw,90px) 0}
+.hero h1{font-size:clamp(2.2rem,4.8vw,3.8rem);line-height:1.04;font-weight:700;font-stretch:85%;margin:0 0 18px;letter-spacing:-.01em}
+.hero .sub{color:var(--suave);font-size:1.1rem;max-width:44ch;margin:0 0 26px;line-height:1.6}
+.hero .acc{display:flex;gap:10px;flex-wrap:wrap}
+.hoja{position:relative;background:var(--hoja);border-radius:4px;padding:30px 32px 26px;box-shadow:0 1px 0 var(--regla),0 30px 60px -30px rgba(30,43,69,.45);transform:rotate(.6deg)}
+.hoja-cab{display:flex;justify-content:space-between;gap:16px;border-bottom:2px solid var(--tinta);padding-bottom:12px;margin-bottom:6px}
+.hoja-cab b{font-size:1.4rem;font-stretch:85%}
+.hoja-cab span{color:var(--suave);font-size:.9rem;text-align:right}
+.partida{display:flex;gap:10px;align-items:baseline;padding:11px 0;border-bottom:1px dashed var(--regla)}
+.partida span:first-child{font-weight:600}
+.partida i{flex:1;border-bottom:1.5px dotted var(--regla);transform:translateY(-4px)}
+.partida span:last-child{color:var(--suave);font-size:.92rem;white-space:nowrap}
+.hoja-total{display:flex;justify-content:space-between;padding-top:14px;font-weight:700;font-size:1.05rem}
+.hoja-total span:last-child{color:var(--sello)}
+.sello{position:absolute;right:-34px;bottom:-46px;width:128px;height:128px;background:rgba(255,255,255,.55);border:3px solid var(--sello);border-radius:50%;color:var(--sello);display:grid;place-items:center;text-align:center;font-weight:700;font-size:.78rem;line-height:1.25;transform:rotate(-14deg);opacity:.85;padding:14px;box-shadow:inset 0 0 0 4px var(--hoja),inset 0 0 0 5.5px var(--sello)}
+.sec{background:var(--hoja);margin:0 auto 18px;width:min(1200px,calc(100% - 24px));border-radius:4px}
+.sec h2{font-size:clamp(1.6rem,3vw,2.2rem);font-stretch:85%;margin:0 0 26px}
+.serv-list li{display:grid;grid-template-columns:minmax(150px,240px) 1fr;gap:20px;padding:16px 0;border-bottom:1px dashed var(--regla)}
+.serv-list li:first-child{border-top:2px solid var(--tinta)}
+.serv-list h3{margin:0;font-size:1.08rem}
+.serv-list p{margin:0;color:var(--suave)}
+.galeria figure{border:1px solid var(--regla);border-radius:4px;overflow:hidden;background:#fff}
+.galeria figcaption{font-size:.9rem;color:var(--suave);padding:9px 12px}
+.pasos{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:p;position:relative}
+.pasos li{counter-increment:p;padding:0 20px 0 0;position:relative}
+.pasos li::before{content:counter(p);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:2px solid var(--tinta);font-weight:700;background:#fff;position:relative;z-index:1;margin-bottom:12px}
+.pasos li::after{content:"";position:absolute;top:17px;left:34px;right:0;border-top:2px dashed var(--regla)}
+.pasos li:last-child::after{display:none}
+.pasos h3{margin:0 0 4px;font-size:1.1rem}.pasos p{margin:0;color:var(--suave)}
+.estrellas{color:var(--sello);letter-spacing:2px}
+.citas blockquote{border-top:2px solid var(--tinta);padding-top:14px}
+.contacto{background:var(--tinta);color:#fff}
+.contacto .lead,.contacto .datos span{color:#AEB9CC}
+.contacto .datos a{color:#fff}
+.form{background:#fff;color:var(--tinta);padding:24px;border-radius:4px}
+.form input,.form textarea{border:1.5px solid var(--regla);border-radius:4px;background:#fff}
+.pie{background:var(--mesa);color:var(--suave)}
+@media (max-width:820px){.hero .in{grid-template-columns:1fr}.hoja{transform:none}.pasos{grid-template-columns:1fr 1fr;row-gap:24px}.pasos li::after{display:none}.serv-list li{grid-template-columns:1fr;gap:4px}}
+@media (max-width:520px){.sello{width:88px;height:88px;font-size:.6rem;right:-8px;top:-36px;bottom:auto;padding:10px}.pasos{grid-template-columns:1fr}.hoja{padding:22px 18px}}
+</style>
+</head>
+<body class="e-presupuesto">
+<div class="demo-bar" role="note">Propuesta de web para Castellón Reformas, preparada por Paula. Textos, fotos y colores se pueden cambiar.</div>
+<header class="cab"><div class="in">
+  <a class="marca" href="#">Castellón Reformas</a>
+  <nav aria-label="Secciones"><a class="lnk" href="#servicios">Servicios</a><a class="lnk" href="#trabajos">Trabajos</a><a class="lnk" href="#contacto">Contacto</a><a class="btn primario peq" href="tel:+34627505124"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg> Llamar</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="in">
+      <div><h1>Reformas de viviendas, locales y comunidades en Castellón</h1><p class="sub">Reformamos viviendas, locales comerciales y comunidades de vecinos: cocinas, baños, suelos, fachadas y accesibilidad. Cuidamos cada detalle y procuramos ensuciar y molestar lo menos posible.</p>
+        <div class="acc"><a class="btn primario" href="https://wa.me/34627505124?text=Hola%2C%20os%20escribo%20desde%20vuestra%20web.%20Quer%C3%ADa%20pedir%20presupuesto%20para%20una%20reforma." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg> Pedir presupuesto</a><a class="btn secundario" href="tel:+34627505124"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg> 627 50 51 24</a></div>
+        <p class="nota-google" style="margin:22px 0 0"><span class="estrellas" aria-hidden="true">★★★★★</span> 4,7 de 5 en Google (46 reseñas)</p>
+      </div>
+      <div class="hoja" aria-label="Ejemplo de presupuesto">
+        <div class="hoja-cab"><b>Presupuesto</b><span>Castellón Reformas<br>Castellón de la Plana</span></div>
+        <div class="partida"><span>Reforma integral</span><i></i><span>A medida</span></div><div class="partida"><span>Baños</span><i></i><span>A medida</span></div><div class="partida"><span>Cocinas</span><i></i><span>A medida</span></div><div class="partida"><span>Albañilería</span><i></i><span>A medida</span></div><div class="partida"><span>Suelos</span><i></i><span>A medida</span></div>
+        <div class="hoja-total"><span>Total</span><span>Lo vemos en la visita</span></div>
+        <div class="sello">Castellón Reformas<br>Castellón de la Plana</div>
+      </div>
+    </div></section>
+<section class="sec servicios" id="servicios"><div class="in">
+    <h2>Partidas que hacemos</h2>
+    <ul class="serv-list"><li><h3>Reforma integral</h3><p>Vivienda completa: distribución, instalaciones y acabados.</p></li><li><h3>Baños</h3><p>Cambio de bañera por plato de ducha, alicatado, sanitarios y muebles.</p></li><li><h3>Cocinas</h3><p>Muebles, encimeras, alicatado e instalaciones de agua y luz.</p></li><li><h3>Albañilería</h3><p>Tabiques, regolas, solados y pequeñas obras.</p></li><li><h3>Suelos</h3><p>Tarima, porcelánico, microcemento y nivelado.</p></li><li><h3>Fachadas y tejados</h3><p>Impermeabilización, goteras, revestimientos y rehabilitación.</p></li><li><h3>Locales y oficinas</h3><p>Adecuación de locales comerciales y oficinas.</p></li><li><h3>Comunidades de vecinos</h3><p>Rampas, accesibilidad y reparación de estructuras</p></li></ul>
+  </div></section>
+<section class="sec trabajos" id="trabajos"><div class="in">
+    <h2>Obras terminadas</h2>
+    <div class="galeria"><figure class="grande"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SoU8kuzeW9KQCKQxPkojf-Vy3lU9d3HV8rKGxzrsdMc6mjnbvV--acC3LT_5ZB93DjBc51dIYbPV4wqPZAVALFo3EEZTpVfwKcRjnxapM_sESK5dOB8gVAdiRXDpQKvKotDpGZGQ=w1600-h1200-k-no" alt="Cocina blanca con península" loading="lazy"><figcaption>Cocina blanca con península</figcaption></figure><figure class=""><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QBCEbgpCpJaG1MUUkjiKkriEP-_xkDsP8G9a0FgrmAY550DNehKDlhlB7MVFdGw4uCbj3tVDqm4I_O1KNjJSzYMLOa8bvcXnbclReOL82YH7UBhuJvZN3GIqJjClExGzvx6DJy=w1600-h1200-k-no" alt="Cocina con electrodomésticos integrados" loading="lazy"><figcaption>Cocina con electrodomésticos integrados</figcaption></figure><figure class=""><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TpzdJIiducMR6PDWVfvq2iuDwPOdxEdER5PdQRoAmFPrH9Kuvzdj1ufY7BPcna0FimqlCBoSQllrpwircah6w5cekoPaVKemQNM-Weo-K1JOMBrU7ll7fiVt-wMhtUy3zgC7s1=w1600-h1200-k-no" alt="Ducha con azulejo hidráulico" loading="lazy"><figcaption>Ducha con azulejo hidráulico</figcaption></figure><figure class=""><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RdlP1zm9N_5lreeP6V-h8o7TCVSEVAO833wIf76ClZTL7fX_vKPWmL8XvFxGNVagP1TaRXXTClPTb0QDTe0tYbCqtDvSWxmfIdJKhlu_rv6atbvwGBD-E_iwQkZZ4vcr4yK18=w1600-h1200-k-no" alt="Salón y cocina abiertos" loading="lazy"><figcaption>Salón y cocina abiertos</figcaption></figure><figure class=""><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RkzyuUaRRcGuFnKMQzZXAR8NoW26Eg-S6IMEc-rFhzBXjZHx4ZsorU7-QoPOdT9-ZVNBOMx67Tf1f6hLkDpvUtFwN_w3hj9_Luy_1mBx05Lvz0yY-HsTs1jaI6hyvuAg8R613I0Q=w1600-h1200-k-no" alt="Reforma de local comercial" loading="lazy"><figcaption>Reforma de local comercial</figcaption></figure><figure class=""><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SG2QfC2EDfOUIDV9z2BmVCT_gQUTsykxR9pdbkw8EFo5wlS4Sb794tsy0ChlkPWePfJXoj3ozs4OfEg43y90bYnudGV7pi-1Gkc_OmkRzbnug7uSQ1yLjuvxGug45WwFu_WvFStQ=w1600-h1200-k-no" alt="Baño con mueble suspendido" loading="lazy"><figcaption>Baño con mueble suspendido</figcaption></figure><figure class=""><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SC-eITr3rn5pCznMVIVGjbHeKk46tNbRd89dXULiblP1lztP6gnXL1u3cJy_WUAUWtcLteDe_gEB3k9IY41E6tfz0epbDAOHasjGA7gwd_F9X4g3YWcEXddRMjsqbmRs9_DjzqNg=w1600-h1200-k-no" alt="Suelo de mosaico" loading="lazy"><figcaption>Suelo de mosaico</figcaption></figure><figure class=""><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TPT0wFti9onDTfzOb6L9-dh6KDPeGg7SLf6XT9ThQc5KwmP1Hmvks_4S26S0JVA6xeGytIqv1xUvlICaBkhodtuHLL4zc7SGqWRstbVIymX3DU3AFCyBjZPyF492loeTMdApPz=w1600-h1200-k-no" alt="Rehabilitación de fachada" loading="lazy"><figcaption>Rehabilitación de fachada</figcaption></figure></div>
+  </div></section>
+<section class="sec proceso" id="proceso"><div class="in">
+    <h2>Cómo trabajamos</h2>
+    <ol class="pasos"><li><h3>Visita</h3><p>Vamos a ver el espacio, tomamos medidas y escuchamos lo que quieres.</p></li><li><h3>Presupuesto</h3><p>Te lo enviamos por escrito y detallado, partida por partida.</p></li><li><h3>Obra</h3><p>Acordamos fechas y te mantenemos al día mientras trabajamos.</p></li><li><h3>Entrega</h3><p>Revisamos juntos el resultado y dejamos todo limpio.</p></li></ol>
+  </div></section>
+<section class="sec resenas" id="opiniones"><div class="in">
+    <h2>Lo que dicen nuestros clientes</h2>
+    <p class="nota-google"><span class="estrellas" aria-hidden="true">★★★★★</span> 4,7 de 5 en Google (46 reseñas)</p>
+    <div class="citas"><blockquote><p>Desde que me los recomendaron hace ya unos años, las 3 ó 4 reformas que hemos hecho en casa, hemos contado con ellos. Siempre quedamos encantados. Son rápidos, trabajan muy bien y se preocupan por no ensuciar y molestar lo menos posible. Muy profesionales.</p><footer>César L.</footer></blockquote><blockquote><p>Recomendable totalmente.Grandes profesionales, puntuales, trabajos muy bien hechos, cuidan hasta el último detalle. Y muy buena comunicación con el cliente, tanto para cumplir con lo que se pide como para hablar de los trabajos realizados.</p><footer>Peluquería Hermanas Martí</footer></blockquote><blockquote><p>Contacte con ellos por sus buenas referencias y ha sido un acierto, contentos con el trabajo realizado. Muy atentos y serios, buenos profesionales, limpieza al finalizar el trabajo. Recomendable.</p><footer>Marta V.</footer></blockquote></div>
+  </div></section>
+<section class="sec contacto" id="contacto"><div class="in contacto-grid">
+    <div>
+      <h2>Pide tu presupuesto</h2>
+      <p class="lead">Cuéntanos qué quieres reformar y te contestamos lo antes posible.</p>
+      <ul class="datos">
+        <li><span>Teléfono</span><a href="tel:+34627505124">627 50 51 24</a></li>
+        
+        <li><span>Dirección</span>Carrer Governador Bermúdez de Castro, 42, 12003 Castelló de la Plana</li>
+        
+        
+      </ul>
+    </div>
+    <form class="form" id="formPresupuesto">
+      <label>Tu nombre<input name="nombre" autocomplete="name" required></label>
+      <label>Qué quieres reformar<textarea name="mensaje" rows="4" required placeholder="Por ejemplo: cambiar la bañera por un plato de ducha en un baño de unos 5 m²"></textarea></label>
+      <button class="btn primario" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg> Enviar por WhatsApp</button>
+      <p class="mini">Se abrirá WhatsApp con tu mensaje ya escrito.</p>
+    </form>
+  </div><div class="in mapa"><iframe title="Mapa: Castellón Reformas" src="https://www.google.com/maps?q=Carrer%20Governador%20Berm%C3%BAdez%20de%20Castro%2C%2042%2C%2012003%20Castell%C3%B3%20de%20la%20Plana%2C%20Castell%C3%B3n%20de%20la%20Plana&output=embed&hl=es" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><a href="https://www.google.com/maps/search/?api=1&query=Carrer%20Governador%20Berm%C3%BAdez%20de%20Castro%2C%2042%2C%2012003%20Castell%C3%B3%20de%20la%20Plana%2C%20Castell%C3%B3n%20de%20la%20Plana" target="_blank" rel="noopener">Cómo llegar</a></div></section>
+</main>
+<footer class="pie"><div class="in">
+    <p><strong>Castellón Reformas</strong>, reformas en Castellón de la Plana.</p>
+    <p class="legal"><a href="#" data-legal>Aviso legal</a> <a href="#" data-legal>Privacidad</a> <a href="#" data-legal>Cookies</a></p>
+  </div></footer>
+<a class="wa-flotante" href="https://wa.me/34627505124?text=Hola%2C%20os%20escribo%20desde%20vuestra%20web.%20Quer%C3%ADa%20pedir%20presupuesto%20para%20una%20reforma." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+<script>
+(function(){
+  var f=document.getElementById('formPresupuesto');
+  if(f) f.addEventListener('submit',function(e){e.preventDefault();var n=f.nombre.value.trim(),m=f.mensaje.value.trim();
+    var t='Hola, soy '+n+'. Os escribo desde vuestra web para pedir presupuesto: '+m;
+    window.open('https://wa.me/34627505124?text='+encodeURIComponent(t),'_blank');});
+  var ba=document.querySelector('.ba');
+  if(ba){var r=ba.querySelector('input');var set=function(){ba.style.setProperty('--pos',r.value+'%');};r.addEventListener('input',set);set();}
+})();
+</script>
+</body>
+</html>
