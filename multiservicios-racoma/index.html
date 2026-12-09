@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multiservicios Racoma | Reformas en Granada</title>
+<meta name="description" content="Reformamos baños, cocinas, viviendas completas, patios y piscinas en Granada. Nos encargamos de la albañilería, la fontanería, la electricidad y la pintura">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.in{width:min(1160px,calc(100% - 40px));margin:0 auto}
+.cab{position:sticky;top:0;z-index:20}
+.cab .in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.marca{text-decoration:none}
+.cab nav{display:flex;gap:22px;align-items:center;font-weight:500}
+.cab nav a{text-decoration:none}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 20px;text-decoration:none;font-weight:600;border:0;cursor:pointer;font:inherit;font-weight:600;line-height:1.2}
+.btn.peq{padding:9px 14px}
+.sec{padding:clamp(56px,8vw,96px) 0}
+.sec h3{line-height:1.2}
+ul,ol{list-style:none;margin:0;padding:0}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;align-items:start}
+.galeria figure{margin:0}
+.galeria img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.galeria .grande{grid-column:span 2;grid-row:span 2;align-self:stretch;display:flex;flex-direction:column}
+.galeria .grande img{aspect-ratio:auto;flex:1;min-height:0;height:100%}
+.galeria.vacia figure{opacity:.9}
+.nota{color:inherit;opacity:.7;margin:14px 0 0;font-size:.95rem}
+.nota-google{font-size:1.05rem;margin:-10px 0 26px}
+.citas{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.citas blockquote{margin:0}
+.citas p{margin:0 0 10px}
+.citas footer{font-weight:600;font-size:.95rem}
+.contacto-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px);align-items:start}
+.contacto h2{margin-top:0}
+.contacto .lead{font-size:1.1rem;margin:-14px 0 24px;max-width:40ch}
+.datos li{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:10px 0;border-top:1px solid rgba(255,255,255,.15)}
+.datos span{font-size:.92rem}
+.form{display:flex;flex-direction:column;gap:14px}
+.form label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:.95rem}
+.form input,.form textarea{font:inherit;padding:12px 14px;width:100%;color:inherit}
+.form .btn{justify-content:center}
+.form .mini{margin:0;font-size:.85rem;opacity:.7}
+.mapa{margin-top:clamp(28px,4vw,44px);position:relative}
+.mapa iframe{display:block;width:100%;height:clamp(260px,32vw,380px);border:0;border-radius:var(--radio,8px);background:rgba(127,127,127,.15)}
+.mapa a{position:absolute;right:14px;bottom:14px;background:#fff;color:#1d1d1d;text-decoration:none;font-weight:600;font-size:.92rem;padding:9px 14px;border-radius:var(--radio,8px);box-shadow:0 6px 18px -6px rgba(0,0,0,.35)}
+.pie .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:26px 0;font-size:.92rem}
+.pie p{margin:0}
+.pie .legal{display:flex;gap:16px}
+.wa-flotante{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:none;place-items:center;box-shadow:0 8px 24px -6px rgba(0,0,0,.4);z-index:30}
+.wa-flotante svg{width:28px;height:28px}
+.demo-bar{background:#FFF4C2;color:#3D3300;text-align:center;font:500 14px/1.4 system-ui,sans-serif;padding:9px 16px}
+@media (max-width:820px){.cab nav .lnk{display:none}.contacto-grid{grid-template-columns:1fr}.galeria .grande{grid-column:auto;grid-row:auto}.galeria .grande img{aspect-ratio:4/3;height:auto}}
+@media (max-width:640px){.wa-flotante{display:grid}body{font-size:16px}.datos li{grid-template-columns:1fr;gap:2px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+:root{--radio:18px;--verde:#1E5A4E;--verde-2:#2D7766;--ocre:#C99528;--tinta:#1C2321;--gris:#5F6967;--junta:#E2E8E5;--fondo:#FFFFFF;--suave:#F1F5F3}
+body{font-family:Figtree,system-ui,sans-serif;background:var(--fondo);color:var(--tinta)}
+h1,h2,h3,.marca{font-family:"Bricolage Grotesque",Figtree,sans-serif}
+.cab{background:var(--fondo)}
+.marca{font-weight:800;font-size:1.2rem;color:var(--verde)}
+.btn{border-radius:999px}
+.btn.primario{background:var(--verde);color:#fff}
+.btn.secundario{background:var(--suave);color:var(--verde)}
+.hero .in{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px);align-items:stretch;padding:clamp(28px,5vw,56px) 0 clamp(40px,7vw,80px)}
+.hero .texto{align-self:center}
+.hero h1{font-size:clamp(2.4rem,5.6vw,4.4rem);line-height:1;font-weight:800;margin:0 0 20px;color:var(--verde);font-variation-settings:"opsz" 96}
+.hero .sub{font-size:1.15rem;color:var(--gris);max-width:44ch;margin:0 0 28px;line-height:1.6}
+.hero .acc{display:flex;gap:10px;flex-wrap:wrap}
+.panel-azulejo{border-radius:28px;overflow:hidden;position:relative;min-height:380px;background-color:#F6F2E6;background-image:radial-gradient(circle at 50% 50%,#C99528 0 18%,transparent 19%),radial-gradient(circle at 0 0,#1E5A4E 0 30%,transparent 31%),radial-gradient(circle at 100% 0,#1E5A4E 0 30%,transparent 31%),radial-gradient(circle at 0 100%,#1E5A4E 0 30%,transparent 31%),radial-gradient(circle at 100% 100%,#1E5A4E 0 30%,transparent 31%),conic-gradient(from 45deg at 50% 50%,transparent 0 25%,#C9952822 0 50%,transparent 0 75%,#C9952822 0);background-size:64px 64px}
+.panel-azulejo img{position:absolute;inset:22px;width:calc(100% - 44px);height:calc(100% - 44px);object-fit:cover;border-radius:16px}
+.sello{position:absolute;left:22px;bottom:22px;background:#fff;border-radius:16px;padding:12px 16px;box-shadow:0 10px 30px -12px rgba(28,35,33,.4);font-size:.95rem;line-height:1.3}
+.sello b{display:block;font-family:"Bricolage Grotesque";font-size:1.5rem;color:var(--verde)}
+.ph{background-color:#F6F2E6;background-image:radial-gradient(circle at 50% 50%,#C99528 0 18%,transparent 19%),radial-gradient(circle at 0 0,#1E5A4E 0 30%,transparent 31%),radial-gradient(circle at 100% 0,#1E5A4E 0 30%,transparent 31%),radial-gradient(circle at 0 100%,#1E5A4E 0 30%,transparent 31%),radial-gradient(circle at 100% 100%,#1E5A4E 0 30%,transparent 31%),conic-gradient(from 45deg at 50% 50%,transparent 0 25%,#C9952822 0 50%,transparent 0 75%,#C9952822 0);background-size:64px 64px;border-radius:16px}
+.sec h2{font-size:clamp(1.8rem,3.6vw,2.7rem);font-weight:750;margin:0 0 30px;color:var(--verde)}
+.servicios{background:var(--suave)}
+.serv-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.serv-list li{background:#fff;border-radius:18px;padding:22px 22px 22px 70px;position:relative}
+.serv-list li::before{content:"";position:absolute;left:22px;top:24px;width:30px;height:30px;border-radius:7px;background-color:#F6F2E6;background-image:radial-gradient(circle at 50% 50%,#C99528 0 18%,transparent 19%),radial-gradient(circle at 0 0,#1E5A4E 0 30%,transparent 31%),radial-gradient(circle at 100% 0,#1E5A4E 0 30%,transparent 31%),radial-gradient(circle at 0 100%,#1E5A4E 0 30%,transparent 31%),radial-gradient(circle at 100% 100%,#1E5A4E 0 30%,transparent 31%),conic-gradient(from 45deg at 50% 50%,transparent 0 25%,#C9952822 0 50%,transparent 0 75%,#C9952822 0);background-size:30px 30px}
+.serv-list h3{margin:0 0 4px;font-size:1.15rem}
+.serv-list p{margin:0;color:var(--gris)}
+.galeria figure{border-radius:18px;overflow:hidden;background:var(--suave)}
+.galeria figcaption{font-size:.9rem;color:var(--gris);padding:10px 14px}
+.pasos{counter-reset:p;display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.pasos li{counter-increment:p}
+.pasos li::before{content:counter(p);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--ocre);color:#fff;font-family:"Bricolage Grotesque";font-weight:800;font-size:1.2rem;margin-bottom:14px}
+.pasos h3{margin:0 0 6px;font-size:1.15rem}
+.pasos p{margin:0;color:var(--gris)}
+.estrellas{color:var(--ocre);letter-spacing:2px}
+.citas blockquote{background:var(--suave);border-radius:18px;padding:22px 24px}
+.contacto{background:var(--verde);color:#fff}
+.contacto h2{color:#fff}
+.contacto .lead,.contacto .datos span{color:#BFD8D0}
+.contacto .datos a{color:#fff}
+.form{background:#fff;color:var(--tinta);padding:26px;border-radius:22px}
+.form input,.form textarea{border:1.5px solid var(--junta);border-radius:12px;background:#fff}
+.form .btn.primario{background:var(--verde)}
+.pie{background:#16443B;color:#BFD8D0}
+.pie a{color:#BFD8D0}
+@media (max-width:820px){.hero .in{grid-template-columns:1fr}.panel-azulejo{min-height:300px}.pasos{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.pasos{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="demo-bar" role="note">Propuesta de web para Multiservicios Racoma, preparada por Paula. Textos, fotos y colores se pueden cambiar.</div>
+<header class="cab"><div class="in">
+  <a class="marca" href="#">Multiservicios Racoma</a>
+  <nav aria-label="Secciones"><a class="lnk" href="#servicios">Servicios</a><a class="lnk" href="#trabajos">Trabajos</a><a class="lnk" href="#contacto">Contacto</a><a class="btn primario peq" href="tel:+34645859209"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg> Llamar</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="in">
+      <div class="texto">
+        <h1>Reformas en Granada, del baño a la piscina</h1>
+        <p class="sub">Reformamos baños, cocinas, viviendas completas, patios y piscinas en Granada. Nos encargamos de la albañilería, la fontanería, la electricidad y la pintura, y te asesoramos en cada detalle para que el resultado sea justo lo que buscas.</p>
+        <div class="acc"><a class="btn primario" href="https://wa.me/34645859209?text=Hola%2C%20os%20escribo%20desde%20vuestra%20web.%20Quer%C3%ADa%20pedir%20presupuesto%20para%20una%20reforma." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg> Pedir presupuesto</a><a class="btn secundario" href="tel:+34645859209"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg> Llamar</a></div>
+      </div>
+      <div class="panel-azulejo"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RQeN_XHwzOC5iRzGql1RX0CRBB9vY4RO99g3LRTXXMujUY412vFR7T3zMdrTGIeqfLt7hvH56evxQjx3eNC7n9aEUS6giHZQmyhjIsasvL1sVDmWVSY1BzEfPCEyASzl3_ONUw=w1600-h1200-k-no" alt="Baño con mampara de obra y mueble suspendido">
+        <div class="sello"><b>4,8 ★</b>83 reseñas en Google</div>
+      </div>
+    </div></section>
+<section class="sec servicios" id="servicios"><div class="in">
+    <h2>Qué hacemos</h2>
+    <ul class="serv-list"><li><h3>Reforma integral</h3><p>Vivienda completa: distribución, instalaciones y acabados.</p></li><li><h3>Baños</h3><p>Cambio de bañera por plato de ducha, alicatado, sanitarios y muebles.</p></li><li><h3>Cocinas</h3><p>Muebles, encimeras, alicatado e instalaciones de agua y luz.</p></li><li><h3>Albañilería</h3><p>Tabiques, regolas, solados y pequeñas obras.</p></li><li><h3>Pintura</h3><p>Interior y exterior, alisado de paredes y eliminación de gotelé.</p></li><li><h3>Fontanería</h3><p>Tuberías, desagües, calentadores y reparación de fugas.</p></li><li><h3>Electricidad</h3><p>Cuadros, cableado nuevo, puntos de luz e iluminación LED.</p></li><li><h3>Piscinas</h3><p>Renovación del vaso, revestimiento y zona exterior</p></li><li><h3>Patios y terrazas</h3><p>Solados, cerramientos y jardín</p></li></ul>
+  </div></section>
+<section class="sec trabajos" id="trabajos"><div class="in">
+    <h2>Trabajos recientes</h2>
+    <div class="galeria"><figure class="grande"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sxw7RW7EU2afFojLxcNR_bITyxGcP78KJtVyNiyb8fm3CAqlW63U-BDCLF0ir_ytlFlWaB4Vo3MS13EJEEemADmlygVLX4tPZhptMST62h5Ihcj0IMI8KPQ1pJqYk08UKmko6d=w1600-h1200-k-no" alt="Terraza acristalada con salón" loading="lazy"><figcaption>Terraza acristalada con salón</figcaption></figure><figure class=""><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QL4M-y6kOaR7mTXH9SF3i-RBPbgKwBXAvvHiNVfkwrQQFgp4c4Q0SuCArEtEWFXe8PhF7azX95iR0TGWGbyBe4WSDSmKZ3lHbftGqJXkkjW9zrc6xkk7kuYYI7_LuROq36xKZsD5-JOC4=w1600-h1200-k-no" alt="Piscina renovada" loading="lazy"><figcaption>Piscina renovada</figcaption></figure><figure class=""><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SNBs8t6CuXfqa4aJcEaMDxoQOA6-niJKslKb3HvWGEHudpKl75bAqrkhZSzRmTgTg18OIXjhdB0VI9SNh_BhOErpOkQ7KGrkIoqUY_XCVc1Pl5N1DsZCLs-dUatgxU7UyZUCxB=w1600-h1200-k-no" alt="Cocina" loading="lazy"><figcaption>Cocina</figcaption></figure><figure class=""><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T-jhH2Cz3dQ6z6Odef9SjOzmd3HFDWXKbxhrIlYX5BT9SXsU0NzAtxJOTA5kMH-lhEb8DKg176uHAP5aPcYpxjA2GGaNZquj_4QolMHDmES50RGtrfu8CwCtMRQ2zDKp_G-Xi7uw=w1600-h1200-k-no" alt="Salón con suelo nuevo" loading="lazy"><figcaption>Salón con suelo nuevo</figcaption></figure><figure class=""><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TmHEWgTUSBpAvaiMHlK9LIp4q4PB517eQmD2BewwUcZuwzGdnDLqnOgpxajfas_IB4HggzJumS1fCDKSwz3Qk3G6irnqrzNdkl4zyKxdr9nUVpTbrGLkgK_M7GAdVqaCISAgYadyqnR21U=w1600-h1200-k-no" alt="Piscina exterior" loading="lazy"><figcaption>Piscina exterior</figcaption></figure><figure class=""><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9REGjL8m6WcfU1RXfvekJOAi4hxOs_NWC-M__Reu6xhvXjlbduPErg9LvEgNZOdYV2ilHtfF_S6dHPG9Od1Tl7b4ZKJDeHAhMBi6QQftfcs8o3PUcFAZ1Wap4RTy65hnUksr0Y=w1600-h1200-k-no" alt="Baño con ducha a ras de suelo" loading="lazy"><figcaption>Baño con ducha a ras de suelo</figcaption></figure><figure class=""><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q9rOO1Ve7obN1wxKwxajNOUNSww4XMrVOcHWIh736M_67FAk448tSmibwgRaycsd-Vl7FpyfuE528dp-xTtc3N2KMr7xGlCHLxJD2uoPbHw4v9867Wmpe_X8L0Jp4s9hEeLtvZ=w1600-h1200-k-no" alt="Baño con revestimiento continuo" loading="lazy"><figcaption>Baño con revestimiento continuo</figcaption></figure></div>
+  </div></section>
+<section class="sec proceso" id="proceso"><div class="in">
+    <h2>Cómo trabajamos</h2>
+    <ol class="pasos"><li><h3>Visita</h3><p>Vamos a ver el espacio, tomamos medidas y escuchamos lo que quieres.</p></li><li><h3>Presupuesto</h3><p>Te lo enviamos por escrito y detallado, partida por partida.</p></li><li><h3>Obra</h3><p>Acordamos fechas y te mantenemos al día mientras trabajamos.</p></li><li><h3>Entrega</h3><p>Revisamos juntos el resultado y dejamos todo limpio.</p></li></ol>
+  </div></section>
+<section class="sec resenas" id="opiniones"><div class="in">
+    <h2>Lo que dicen nuestros clientes</h2>
+    <p class="nota-google"><span class="estrellas" aria-hidden="true">★★★★★</span> 4,8 de 5 en Google (83 reseñas)</p>
+    <div class="citas"><blockquote><p>He quedado muy contenta del trabajo que han hecho en el baño, muy diligentes rápidos, detallosos y limpios. Ramón da sugerencias muy prácticas y curiosas, se ve que tiene experiencia Han sido muy amables al dejar el baño y suelo de la zona donde han trabajado limpia.</p><footer>Elena C.</footer></blockquote><blockquote><p>Unos auténticos profesionales. Cuidando cada detalle, la puntualidad, la limpieza. Muy contentos con la reforma de nuestro patio y rápidos, el resultado ha sido mejor de lo que esperábamos! Muchas gracias por vuestro trabajo y profesionalidad!</p><footer>PAP</footer></blockquote><blockquote><p>Me recomendaron trabajar con Ramón y ha sido el acierto de mi vida. Arreglar piscina con nuevo formato y cambiar jardín de casa. Todo perfecto sin ruidos, súper limpios y detallosos al máximo. 100% recomendable. No lo dudes.</p><footer>Román C.</footer></blockquote></div>
+  </div></section>
+<section class="sec contacto" id="contacto"><div class="in contacto-grid">
+    <div>
+      <h2>Pide tu presupuesto</h2>
+      <p class="lead">Cuéntanos qué quieres reformar y te contestamos lo antes posible.</p>
+      <ul class="datos">
+        <li><span>Teléfono</span><a href="tel:+34645859209">645 85 92 09</a></li>
+        
+        <li><span>Dirección</span>C. Pedro Antonio de Alarcón, 13, 18003 Granada</li>
+        
+        
+      </ul>
+    </div>
+    <form class="form" id="formPresupuesto">
+      <label>Tu nombre<input name="nombre" autocomplete="name" required></label>
+      <label>Qué quieres reformar<textarea name="mensaje" rows="4" required placeholder="Por ejemplo: cambiar la bañera por un plato de ducha en un baño de unos 5 m²"></textarea></label>
+      <button class="btn primario" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg> Enviar por WhatsApp</button>
+      <p class="mini">Se abrirá WhatsApp con tu mensaje ya escrito.</p>
+    </form>
+  </div><div class="in mapa"><iframe title="Mapa: Multiservicios Racoma" src="https://www.google.com/maps?q=C.%20Pedro%20Antonio%20de%20Alarc%C3%B3n%2C%2013%2C%2018003%20Granada&output=embed&hl=es" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><a href="https://www.google.com/maps/search/?api=1&query=C.%20Pedro%20Antonio%20de%20Alarc%C3%B3n%2C%2013%2C%2018003%20Granada" target="_blank" rel="noopener">Cómo llegar</a></div></section>
+</main>
+<footer class="pie"><div class="in">
+    <p><strong>Multiservicios Racoma</strong>, reformas en Granada.</p>
+    <p class="legal"><a href="#" data-legal>Aviso legal</a> <a href="#" data-legal>Privacidad</a> <a href="#" data-legal>Cookies</a></p>
+  </div></footer>
+<a class="wa-flotante" href="https://wa.me/34645859209?text=Hola%2C%20os%20escribo%20desde%20vuestra%20web.%20Quer%C3%ADa%20pedir%20presupuesto%20para%20una%20reforma." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+<script>
+(function(){
+  var f=document.getElementById('formPresupuesto');
+  if(f) f.addEventListener('submit',function(e){e.preventDefault();var n=f.nombre.value.trim(),m=f.mensaje.value.trim();
+    var t='Hola, soy '+n+'. Os escribo desde vuestra web para pedir presupuesto: '+m;
+    window.open('https://wa.me/34645859209?text='+encodeURIComponent(t),'_blank');});
+  var ba=document.querySelector('.ba');
+  if(ba){var r=ba.querySelector('input');var set=function(){ba.style.setProperty('--pos',r.value+'%');};r.addEventListener('input',set);set();}
+})();
+</script>
+</body>
+</html>
